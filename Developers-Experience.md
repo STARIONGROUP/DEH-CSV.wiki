@@ -1,8 +1,8 @@
-We welcome contributions to the DEH-CSV Codebase, Please read the [Contribution](https://github.com/RHEAGROUP/DEH-CSV/blob/development/.github/CONTRIBUTING.md) Guidelines. These explain how to make a Pull Request and the style Guidelines.
+We welcome contributions to the DEH-CSV Codebase, Please read the [Contribution](https://github.com/GROUP/DEH-CSV/blob/development/.github/CONTRIBUTING.md) Guidelines. These explain how to make a Pull Request and the style Guidelines.
 
 ## Tickets, Documentation and Code Review
 
-GitHub is used as source repository, for ticketing to report [issues](https://github.com/RHEAGROUP/DEH-CSV/issues), to plan work in sprints and to perform Code Reviews using GitHub PR's.
+GitHub is used as source repository, for ticketing to report [issues](https://github.com/STARIONGROUP/DEH-CSV/issues), to plan work in sprints and to perform Code Reviews using GitHub PR's.
 
 ## IDE
 
@@ -13,19 +13,19 @@ In order to get started with DEH-CSV development, [download VS2022](https://visu
 
 ## Continuous Integration
 
-[GitHub actions](https://github.com/RHEAGROUP/DEH-CSV/actions) are used to perform Continuous Integration:
+[GitHub actions](https://github.com/STARIONGROUP/DEH-CSV/actions) are used to perform Continuous Integration:
   - CodeQL: semantic code analysis to find security vulnerabilities.
-  - Build & Test & SonarQube: build, unit test/coverage, [SonarQube Quality analysis](https://sonarcloud.io/project/overview?id=RHEAGROUP_DEH-CSV)
+  - Build & Test & SonarQube: build, unit test/coverage, [SonarQube Quality analysis](https://sonarcloud.io/project/overview?id=STARIONGROUP_DEH-CSV)
 
 ## SonarQube Status:
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=coverage)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=RHEAGROUP_DEH-CSV&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=RHEAGROUP_DEH-CSV)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=coverage)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=STARIONGROUP_DEH-CSV&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=STARIONGROUP_DEH-CSV)
